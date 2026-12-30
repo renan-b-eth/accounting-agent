@@ -1,0 +1,2 @@
+# Sem dependencias obrigatorias: o projeto usa apenas a biblioteca padrao do Python 3.11+
+# (urllib para falar com a API compativel com OpenAI). pytest e opcional, so para rodar os testes.

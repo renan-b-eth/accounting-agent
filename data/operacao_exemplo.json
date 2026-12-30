@@ -1,0 +1,18 @@
+{
+  "documento": {
+    "tipo": "nota_fiscal_servico",
+    "numero": "000123",
+    "emitente": "Nuvem Fibra Telecom LTDA",
+    "cnpj_emitente": "12.345.678/0001-90",
+    "destinatario": "Rendey Serviços Digitais",
+    "data_emissao": "2026-12-28",
+    "descricao": "Serviço de internet dedicada - competência dezembro/2026",
+    "valor_servicos": 11800.00,
+    "valor_icms": 0.00,
+    "valor_pis": 0.00,
+    "valor_cofins": 0.00,
+    "valor_liquido": 11800.00,
+    "observacao": "Contrato anual de link dedicado. Valor acima do limite de aprovação automática da política interna."
+  },
+  "instrucao": "Registre contabilmente este documento no plano de contas da empresa e me diga o resultado."
+}
