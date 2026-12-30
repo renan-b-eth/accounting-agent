@@ -1,0 +1,29 @@
+{
+  "motivo_encerramento": "concluido",
+  "iteracoes": 4,
+  "resumo_final": "Lançamento contabil registrado: Débito na conta 4.1.2 (Internet e telefonia) e crédito na conta 2.1.1 (Fornecedores nacionais) no valor de R$ 11.800,00 referente à Nota Fiscal de Serviço nº 000123 emitida por Nuvem Fibra Telecom LTDA, data 2026-12-28, descrição \"Serviço de internet dedicada - competência dezembro/2026\". O valor estava acima do limite automático (R$ 10.000,00), porém o lançamento foi aprovado pelo operador Renan Bezerra dos Santos, status final: aprovado. Pendências: nenhuma.",
+  "razao": {
+    "lancamentos_efetivados": 1,
+    "pendentes_de_aprovacao": 0,
+    "valor_total_efetivado": 11800.0,
+    "lancamentos": [
+      {
+        "id": 1,
+        "data": "2026-12-28",
+        "debito": "4.1.2 - Internet e telefonia",
+        "credito": "2.1.1 - Fornecedores nacionais",
+        "valor": 11800.0,
+        "historico": "Nota fiscal servico 000123 - Servico de internet dedicada - competência dezembro/2026 - emitente Nuvem Fibra Telecom LTDA",
+        "status": "aprovado",
+        "aprovado_por": "Renan Bezerra dos Santos"
+      }
+    ]
+  },
+  "decisoes_humanas": [
+    {
+      "lancamento_id": 1,
+      "aprovado": true,
+      "aprovador": "Renan Bezerra dos Santos"
+    }
+  ]
+}

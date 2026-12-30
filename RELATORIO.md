@@ -7,7 +7,7 @@
 
 ## 1. O que o agente faz
 
-Recebe um documento fiscal em JSON (no exemplo, uma nota de serviço de link dedicado de
+Recebe um documento fiscal em JSON (no exemplo, uma nota de serviço de internet dedicada de
 R$ 11.800,00), descobre sozinho as contas contábeis corretas no plano de contas da
 empresa, registra o lançamento e — por estar acima do limite de aprovação da política
 interna (R$ 10.000,00) — para e pede aprovação humana antes de efetivar.
@@ -42,8 +42,21 @@ recusado com pendência em aberto ou sem nenhum lançamento.
 
 ## 5. Resultado da execução real
 
-_(preenchido com a saída da execução com modelo real: motivo de encerramento, iterações,
-lançamentos e decisão humana)_
+Execução em 30/12/2026 com modelo real servido pela NVIDIA NIM
+(`nvidia/nemotron-3.5-lightning-30b-a3b`, endpoint `https://integrate.api.nvidia.com/v1`),
+documento `data/operacao_exemplo.json`.
+
+- Motivo de encerramento: `concluido`
+- Iterações: 4 (limite de 12)
+- Ferramentas chamadas: `consultar_plano_de_contas` (2x), `registrar_lancamento` (1x),
+  `finalizar` (1x)
+- Lançamentos: 1 efetivado, 0 pendentes — D 4.1.2 Internet e telefonia / C 2.1.1
+  Fornecedores nacionais, R$ 11.800,00, data 2026-12-28, NF de serviço 000123
+  (Nuvem Fibra Telecom LTDA)
+- Aprovação humana: o lançamento passou do limite de R$ 10.000,00, o agente parou e pediu
+  aprovação no terminal; a aprovação foi dada durante a execução e o lançamento seguiu
+  como `aprovado` (aprovador registrado: Renan Bezerra dos Santos)
+- Trilha: 11 eventos, 8.579 tokens, 28,9 s de execução
 
 ## 6. Evidência
 
