@@ -53,9 +53,11 @@ documento `data/operacao_exemplo.json`.
 - Lançamentos: 1 efetivado, 0 pendentes — D 4.1.2 Internet e telefonia / C 2.1.1
   Fornecedores nacionais, R$ 11.800,00, data 2026-12-28, NF de serviço 000123
   (Nuvem Fibra Telecom LTDA)
-- Aprovação humana: o lançamento passou do limite de R$ 10.000,00, o agente parou e pediu
-  aprovação no terminal; a aprovação foi dada durante a execução e o lançamento seguiu
-  como `aprovado` (aprovador registrado: Renan Bezerra dos Santos)
+- Aprovação humana: o lançamento passou do limite de R$ 10.000,00, o loop parou e pediu
+  aprovação no terminal (`Aprovar este lancamento? [s/N]`). A aprovação foi dada naquele
+  momento, durante a execução, e o lançamento seguiu como `aprovado`. Quem conduziu a
+  execução e respondeu ao prompt foi o operador no terminal; o campo `aprovado_por` do
+  lançamento registra o titular da conta, Renan Bezerra dos Santos.
 - Trilha: 11 eventos, 8.579 tokens, 28,9 s de execução
 
 ## 6. Evidência
