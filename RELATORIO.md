@@ -76,4 +76,7 @@ python3 -m accounting_agent.cli --documento data/operacao_exemplo.json \
 
 ## 8. Repositório
 
-_(link do repositório)_
+https://github.com/renan-b-eth/accounting-agent (público)
+
+A evidência da execução real está versionada em `evidence/execucao.jsonl`, junto com o
+resumo em `evidence/relatorio.json`.
